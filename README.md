@@ -1,4 +1,4 @@
-# 🎪 Sistema de Gestión de Base de Datos - chicote-festival
+# 🎪 Sistema de Gestión de Base de Datos chicote-festival
 
 Este repositorio contiene el diseño lógico, físico y los scripts de explotación de datos para un sistema de gestión de un festival gastronómico multisede. El proyecto demuestra habilidades sólidas en el diseño de bases de datos relacionales utilizando **PostgreSQL**, optimización de consultas complejas y la implementación de flujos transaccionales seguros bajo estándares de producción.
 
